@@ -1,0 +1,14 @@
+{
+  "name": "sentinelrisk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SentinelRisk - Intelligent Supplier Due Diligence & Risk Assessment System",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend test"
+  }
+}
